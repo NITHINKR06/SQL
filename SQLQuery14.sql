@@ -1,4 +1,8 @@
-﻿CREATE TABLE Student (
+﻿-- ======================================================
+--  MANAGEMENT SYSTEM
+-- ======================================================
+
+CREATE TABLE Student (
     StudentID INT PRIMARY KEY,
     Name VARCHAR(80) NOT NULL,
     Age INT,

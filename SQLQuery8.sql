@@ -1,4 +1,8 @@
-﻿CREATE TABLE Customer (
+﻿-- ======================================================
+--  MANAGEMENT SYSTEM
+-- ======================================================
+
+CREATE TABLE Customer (
     CustomerID   INT PRIMARY KEY,
     Name         VARCHAR(100) NOT NULL,
     City         VARCHAR(80),
